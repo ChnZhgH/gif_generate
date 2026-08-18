@@ -1,3 +1,5 @@
+
+
 # GIF转换工具
 
 这是一个视频转gif的小工具，基于python实现，无论是Windows还是Mac都能用哦
@@ -13,7 +15,6 @@
 ![image-20200426175509987](image/README.asset/image-20200426175509987.png)
 
 继续拖拽图片到上传框或点击上传框，可重新上传视频文件。
-
 
 
 
@@ -95,7 +96,7 @@
      A. 打开终端，拷贝源码至本地：
 
      ```bash
-     git clone ...
+     git clone https://github.com/ChnZhgH/gif_generate
      cd gif_generate
      ```
 
@@ -138,18 +139,3 @@
     pip install -r requirements.txt
     conda install --channel https://conda.anaconda.org/menpo opencv
     ```
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
